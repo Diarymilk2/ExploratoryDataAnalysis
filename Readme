@@ -1,0 +1,143 @@
+# 🎬 Movie Industry Exploratory Data Analysis & Business Intelligence
+
+## 📌 Project Overview
+
+This project focuses on performing **Exploratory Data Analysis (EDA)** and **Business Intelligence (BI)** on a movie dataset.
+The goal is to extract meaningful insights, identify trends, and answer business-related questions using **Python and SQL**.
+
+The dataset contains information such as movie titles, genres, directors, cast, IMDB ratings, box office revenue, runtime, language, and country.
+
+---
+
+## 🎯 Objectives
+
+* Perform data cleaning and preprocessing
+* Analyze numerical and categorical features
+* Identify patterns and trends in movie data
+* Answer business questions using SQL
+* Build KPI-based insights for dashboarding
+
+---
+
+## 🛠️ Tools & Technologies Used
+
+* Python
+* Pandas
+* NumPy
+* Matplotlib
+* Seaborn
+* SQLite
+* Visual Studio Code
+
+---
+
+## 📂 Project Structure
+
+```
+movie-eda-business-intelligence/
+│
+├── data/
+│   └── movies.xlsx
+│
+├── notebooks/
+│   └── movie_eda.py
+│
+├── sql/
+│   └── business_queries.sql
+│
+├── dashboard/
+│   └── dashboard_mockup.pptx
+│
+└── README.md
+```
+
+---
+
+## 🧹 Data Cleaning Steps
+
+* Removed duplicate records
+* Handled missing values (replaced "Unknown" with nulls)
+* Standardized text fields (genre, country, language)
+* Trimmed extra spaces and corrected formatting
+
+---
+
+## 📊 Exploratory Data Analysis
+
+The following analyses were performed:
+
+### 🔹 Univariate Analysis
+
+* Distribution of IMDB ratings
+* Genre-wise movie counts
+* Country-wise movie distribution
+
+### 🔹 Multivariate Analysis
+
+* Runtime vs IMDB rating (scatter plot)
+* Correlation between rating, revenue, and runtime (heatmap)
+
+---
+
+## 🧠 SQL Business Questions
+
+Key business insights were extracted using SQL queries:
+
+* Top 5 movies by box office revenue
+* Average IMDB rating by genre
+* Top directors based on number of movies
+* Country-wise movie production
+* Movies with runtime greater than 150 minutes
+
+---
+
+## 📈 Key Insights
+
+* Action and Sci-Fi genres dominate the dataset
+* Certain directors consistently produce highly rated movies
+* Longer runtime shows a slight positive relationship with ratings
+* Majority of movies are produced in the USA
+* Dataset contains repeated revenue values, indicating possible placeholder data
+
+---
+
+## 📊 KPI Metrics
+
+* Total Movies
+* Average IMDB Rating
+* Total Box Office Revenue
+
+These KPIs can be used to design a business dashboard.
+
+---
+
+## 🎥 Project Demonstration
+
+A 5–7 minute video presentation explaining:
+
+* Data cleaning process
+* EDA insights
+* SQL queries
+* KPI dashboard
+
+---
+
+## 🚀 Conclusion
+
+This project demonstrates how raw data can be transformed into meaningful business insights using **EDA and SQL**.
+It highlights essential data analysis skills such as data cleaning, visualization, and query-based analysis.
+
+---
+
+## 📌 Future Improvements
+
+* Use real-world revenue data for better analysis
+* Build an interactive dashboard using Power BI or Tableau
+* Apply machine learning models for prediction
+
+---
+
+## 👩‍💻 Author
+
+Hema Nookala
+Data Analytics Intern
